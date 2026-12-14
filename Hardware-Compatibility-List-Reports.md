@@ -1,7 +1,20 @@
-This table is created based on user reports so far:
+This table is created based on testing and user issues reporting so far.
 
 | Machine                             | Controller                                     | OS                          | Version | By        |
 |-------------------------------------|------------------------------------------------|-----------------------------|---------|-----------|
-| ThinkPad P14s Gen 1                 | Intel Comet Lake PCH-LP (400-series), xHCI 1.1 | Windows 98 SE               | 0.1.7.0 | yeokm1    |
-| ThinkPad T60                        | Intel ICH7-M (82801GBM), EHCI + UHCI           | Windows ME                  | 0.1.4.0 | Community |
+| 2020 ThinkPad P14s Gen 1            | Intel Comet Lake PCH-LP (400-series), xHCI 1.1 | Windows 98 SE               | 0.1.7.0 | yeokm1    |
+| 2006 ThinkPad T60                   | Intel ICH7-M (82801GBM), EHCI + UHCI           | Windows ME                  | 0.1.4.0 | Community |
 | ASUS PRIME H310M-R R2.0 (BIOS 2208) | Intel H310 Cannon Point-H PCH (300-series)     | Windows XP Professional x64 | 0.1.7.0 | Community |
+
+These reports are from the predecessor xHCI98 which this project draws it's historical code from so the compatibility still applies.
+| Machine                                     | Controller                                                               | OS                              | By                                                                                                              |
+|---------------------------------------------|--------------------------------------------------------------------------|---------------------------------|-----------------------------------------------------------------------------------------------------------------|
+| 2012 Lenovo B490                            | Intel Ivy Bridge, Panther Point HM77 (7-series) PCH, xHCI 1.0 + EHCI     | Windows 98 SE                   | yeokm1                                                                                                          |
+| 2012 HP EliteBook 2570p                     | Intel Ivy Bridge, Panther Point QM77 (7-series) PCH, xHCI 1.0 + EHCI     | Windows XP Professional x64 SP2 | Community                                                                                                       |
+| 2012 HP EliteBook 8470p                     | Intel Ivy Bridge, Panther Point QM77 (7-series) PCH, xHCI 1.0 + EHCI     | Windows XP Professional x64 SP2 | yeokm1                                                                                                          |
+| 2015 Dell Latitude E7250                    | Intel Broadwell-U, Wildcat Point-LP (9-series) PCH, xHCI 1.0 + EHCI      | Windows XP Professional x64 SP2 | yeokm1                                                                                                          |
+| 2016 ThinkPad E460                          | Intel Skylake, Sunrise Point-LP (100-series) PCH, xHCI 1.0               | Windows 98 SE                   | yeokm1                                                                                                          |
+| 2018 HP EliteBook 850 G5                    | Intel Sunrise Point-LP (100-series) PCH, xHCI 1.0                        | Windows 98 SE                   | Community                                                                                                       |
+| ASUS ROG Crosshair X870E Apex               | AMD 800-series chipset + Ryzen (Raphael) xHCI; ASMedia ASM4242 USB4 host | Windows 98 SE, Windows 10       | yeokm1                                                                                                          |
+| Omores' Intel and AMD desktops              | Intel H110, B360; AMD B550, X570, X670                                   | Windows 98 SE                   | [Omores](https://www.reddit.com/r/windows98/comments/1whzyoa/xhci98_windows_98_gets_usb_3x_controller_support/) |
+| VMware Workstation 26 (virtual hardware 21) | VMware virtual xHCI (15AD:077A); USB 3.0 stick ran at SuperSpeed         | Windows XP SP3 (guest)          | [Community](https://github.com/yeokm1/xhci98/issues/25)                                                         |                                                      |
